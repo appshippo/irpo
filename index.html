@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International Rights Protection Organization | IRPO India</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-space min-h-screen text-slate-100 flex flex-col justify-between selection:bg-amber-500 selection:text-slate-900">
+
+  <!-- Background Decorative Blurs -->
+  <div class="stars-container pointer-events-none">
+    <div class="glow bg-blue-900/10 top-[10%] left-[20%] w-[40%] h-[40%]"></div>
+    <div class="glow bg-amber-900/5 bottom-[20%] right-[10%] w-[50%] h-[50%]"></div>
+  </div>
+
+  <!-- MAIN WRAPPER -->
+  <div class="w-full max-w-6xl mx-auto px-4 md:px-6 py-6 flex-grow flex flex-col gap-6">
+    
+    <!-- Top Navigation Bar -->
+    <header class="glass-panel border-slate-800/80 bg-slate-950/60 py-4 px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 bg-white border border-slate-200/80 rounded-xl overflow-hidden shadow-md flex items-center justify-center p-0.5">
+          <img src="logo.jpg" alt="IRPO Logo" class="max-w-full max-h-full object-contain">
+        </div>
+        <div class="text-left">
+          <h1 class="text-lg md:text-xl font-bold tracking-tight text-white flex items-center gap-2">
+            INTERNATIONAL RIGHTS
+          </h1>
+          <p class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">
+            Protection Organization | IRPO India
+          </p>
+        </div>
+      </div>
+      
+      <!-- Tab Controls -->
+      <nav class="flex flex-wrap gap-1.5 bg-slate-900/80 p-1 rounded-xl border border-slate-800">
+        <button onclick="switchTab('home')" id="tab-home" class="nav-btn active">
+          <i data-lucide="home" class="w-3.5 h-3.5"></i> Home
+        </button>
+        <button onclick="switchTab('complaint')" id="tab-complaint" class="nav-btn">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i> File Complaint
+        </button>
+        <button onclick="switchTab('education')" id="tab-education" class="nav-btn">
+          <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Rights Guide
+        </button>
+        <button onclick="switchTab('about')" id="tab-about" class="nav-btn">
+          <i data-lucide="info" class="w-3.5 h-3.5"></i> About Trust
+        </button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: HOME PAGE (DASHBOARD & OVERVIEW) -->
+    <section id="content-home" class="tab-content flex flex-col gap-6">
+      
+      <!-- Hero Banner -->
+      <div class="glass-panel border-amber-500/20 bg-gradient-to-r from-slate-950/80 to-slate-900/40 p-8 text-left relative overflow-hidden success-glow rounded-3xl min-h-[260px] flex flex-col justify-between">
+        <div class="absolute right-[-10%] top-[-20%] w-[40%] h-[140%] bg-amber-500/5 blur-3xl rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-xl flex flex-col gap-3">
+          <span class="text-xs font-extrabold text-amber-400 tracking-widest font-mono uppercase bg-amber-950/50 border border-amber-900/60 px-3 py-1 rounded-full w-max">
+            Advocacy • Mediation • Protection
+          </span>
+          <h2 class="text-2xl md:text-4xl font-extrabold tracking-tight text-white font-title leading-tight">
+            Defending Your Dignity. <br>
+            <span class="text-amber-400">Protecting Your Rights.</span>
+          </h2>
+          <p class="text-xs md:text-sm text-slate-300 leading-relaxed mt-1">
+            We are a registered legal-advocacy and human rights protection trust. We assist citizens in resolving rights disputes, fighting consumer fraud, and reporting civic issues.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 mt-6">
+          <button onclick="switchTab('complaint')" class="btn-gold flex items-center gap-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(245,158,11,0.2)]">
+            <i data-lucide="plus-circle" class="w-4 h-4"></i> File a Complaint
+          </button>
+          <button onclick="switchTab('education')" class="btn-dark flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition active:scale-95">
+            <i data-lucide="book-open" class="w-4 h-4"></i> Know Your Rights
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Stats Counter Dashboard -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass-panel border-slate-800/80 bg-slate-900/30 p-4 text-center">
+          <span class="text-2xl md:text-3xl font-extrabold text-white block font-mono" id="stat-cases">12,480</span>
+          <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-1 block">Complaints Received</span>
+        </div>
+        <div class="glass-panel border-slate-800/80 bg-slate-900/30 p-4 text-center">
+          <span class="text-2xl md:text-3xl font-extrabold text-emerald-400 block font-mono" id="stat-resolved">11,890</span>
+          <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-1 block">Resolved Cases</span>
+        </div>
+        <div class="glass-panel border-slate-800/80 bg-slate-900/30 p-4 text-center">
+          <span class="text-2xl md:text-3xl font-extrabold text-sky-400 block font-mono" id="stat-districts">38</span>
+          <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-1 block">Districts Monitored</span>
+        </div>
+        <div class="glass-panel border-slate-800/80 bg-slate-900/30 p-4 text-center">
+          <span class="text-2xl md:text-3xl font-extrabold text-amber-400 block font-mono" id="stat-members">2,500</span>
+          <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-1 block">Active Officers</span>
+        </div>
+      </div>
+
+      <!-- Main Focus Areas Grid -->
+      <div class="flex flex-col gap-4 text-left">
+        <h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Core Citizen Portfolios</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Portfolio 1: Legal Support -->
+          <div class="glass-panel border-slate-800/80 bg-slate-900/20 p-5 flex flex-col justify-between min-h-[180px]">
+            <div>
+              <span class="text-2xl p-2 bg-slate-950 border border-slate-800 rounded-xl w-10 h-10 flex items-center justify-center mb-3">
+                ⚖️
+              </span>
+              <h4 class="text-base font-bold text-white">Legal Guidance & Advocacy</h4>
+              <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                Counseling on general rights, helping draft formal notices, and mediating property, housing, or domestic rights disputes.
+              </p>
+            </div>
+            <span class="text-[10px] text-amber-500 font-bold uppercase mt-4 block">Resolving Disputes →</span>
+          </div>
+
+          <!-- Portfolio 2: Consumer Rights -->
+          <div class="glass-panel border-slate-800/80 bg-slate-900/20 p-5 flex flex-col justify-between min-h-[180px]">
+            <div>
+              <span class="text-2xl p-2 bg-slate-950 border border-slate-800 rounded-xl w-10 h-10 flex items-center justify-center mb-3">
+                🛍️
+              </span>
+              <h4 class="text-base font-bold text-white">Consumer Protection</h4>
+              <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                Assisting in complaints against unfair trade practices, defective products, financial fraud, and poor services.
+              </p>
+            </div>
+            <span class="text-[10px] text-amber-500 font-bold uppercase mt-4 block">Defending Consumers →</span>
+          </div>
+
+          <!-- Portfolio 3: Civic Infrastructure -->
+          <div class="glass-panel border-slate-800/80 bg-slate-900/20 p-5 flex flex-col justify-between min-h-[180px]">
+            <div>
+              <span class="text-2xl p-2 bg-slate-950 border border-slate-800 rounded-xl w-10 h-10 flex items-center justify-center mb-3">
+                🚧
+              </span>
+              <h4 class="text-base font-bold text-white">Civic & Infrastructure Help</h4>
+              <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                Providing standard legal petitions for local infrastructure issues (streetlights, drainage systems, local maintenance, health concerns).
+              </p>
+            </div>
+            <span class="text-[10px] text-amber-500 font-bold uppercase mt-4 block">Civic Action →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: COMPLAINT CENTER -->
+    <section id="content-complaint" class="tab-content hidden max-w-2xl mx-auto w-full flex flex-col gap-6 text-left">
+      
+      <!-- Active Wizard Panel -->
+      <div id="complaint-wizard" class="glass-panel border-slate-800/80 bg-slate-900/20 p-6 md:p-8 flex flex-col gap-5">
+        <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+          <div>
+            <h3 class="text-lg font-bold text-white">Citizen Complaint Portal</h3>
+            <p class="text-[10px] text-slate-400">File a complaint for review by IRPO legal officers</p>
+          </div>
+          <!-- Wizard Step tracker -->
+          <span class="text-[10px] text-amber-400 font-mono font-bold bg-amber-950 border border-amber-900 px-2 py-0.5 rounded" id="wizard-step-label">
+            STEP 1 OF 3
+          </span>
+        </div>
+
+        <!-- Form Step 1: Complainant Details -->
+        <div id="step-1" class="flex flex-col gap-4">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Your Personal Details</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="flex flex-col gap-1.5">
+              <label class="text-[10px] text-slate-400 uppercase font-bold">Full Name</label>
+              <input type="text" id="comp-name" placeholder="John Doe" class="input-field">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label class="text-[10px] text-slate-400 uppercase font-bold">Phone Number</label>
+              <input type="tel" id="comp-phone" placeholder="+91-XXXXX XXXXX" class="input-field">
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="flex flex-col gap-1.5">
+              <label class="text-[10px] text-slate-400 uppercase font-bold">Email Address</label>
+              <input type="email" id="comp-email" placeholder="john@example.com" class="input-field">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label class="text-[10px] text-slate-400 uppercase font-bold">District / State</label>
+              <input type="text" id="comp-district" placeholder="Krishnagiri, Tamil Nadu" class="input-field">
+            </div>
+          </div>
+          
+          <button onclick="goToStep(2)" class="btn-primary-form mt-4 flex items-center justify-center gap-1 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold py-2 rounded-xl text-xs uppercase tracking-wider">
+            Next: Complaint Information <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Form Step 2: Complaint Details -->
+        <div id="step-2" class="flex flex-col gap-4 hidden">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Complaint Description</h4>
+          <div class="flex flex-col gap-1.5">
+            <label class="text-[10px] text-slate-400 uppercase font-bold">Category of Issue</label>
+            <select id="comp-category" class="input-field select-field">
+              <option value="Consumer Fraud">Consumer Fraud & Unfair Services</option>
+              <option value="Police Grievance">Police & Bureaucracy Grievance</option>
+              <option value="Civic/Drainage">Civic / Infrastructure / Drainage</option>
+              <option value="Cyber Crime">Online Scam / Cyber Crime</option>
+              <option value="Human Rights Violation">General Human Rights Abuse</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label class="text-[10px] text-slate-400 uppercase font-bold">Describe what happened</label>
+            <textarea id="comp-desc" rows="4" placeholder="Detail the issue, dates, amounts, and parties involved..." class="input-field resize-none"></textarea>
+          </div>
+
+          <div class="flex gap-3 mt-4">
+            <button onclick="goToStep(1)" class="flex-1 btn-dark py-2 rounded-xl text-xs uppercase font-semibold text-center border border-slate-800 text-slate-400 hover:text-white">
+              Back
+            </button>
+            <button onclick="goToStep(3)" class="flex-1 btn-primary-form flex items-center justify-center gap-1 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold py-2 rounded-xl text-xs uppercase tracking-wider">
+              Next: Review & Submit <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Form Step 3: Review and Submit -->
+        <div id="step-3" class="flex flex-col gap-4 hidden">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Declaration & Submit</h4>
+          <p class="text-xs text-slate-400 leading-normal">
+            By submitting, you declare that the facts mentioned above are true to your knowledge. IRPO will catalog this complaint under our private dispute resolution system and match you with a volunteer legal officer.
+          </p>
+          <div class="flex items-center gap-2 bg-slate-950/40 border border-slate-800 rounded-xl p-3 text-xs">
+            <input type="checkbox" id="comp-declare" class="w-4 h-4 accent-amber-500 cursor-pointer">
+            <label for="comp-declare" class="text-slate-300 cursor-pointer">I confirm the details are correct.</label>
+          </div>
+
+          <div class="flex gap-3 mt-4">
+            <button onclick="goToStep(2)" class="flex-1 btn-dark py-2 rounded-xl text-xs uppercase font-semibold text-center border border-slate-800 text-slate-400 hover:text-white">
+              Back
+            </button>
+            <button onclick="submitComplaint()" class="flex-1 btn-primary-form flex items-center justify-center gap-1 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-2 rounded-xl text-xs uppercase tracking-wider">
+              Submit Complaint <i data-lucide="check" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUCCESS / RECEIPT SCREEN -->
+      <div id="complaint-receipt" class="glass-panel border-emerald-500 bg-emerald-950/5 p-6 md:p-8 flex flex-col gap-6 text-center hidden relative overflow-hidden">
+        <div class="flex flex-col items-center gap-3">
+          <span class="text-4xl p-3 bg-slate-950/80 border-2 border-emerald-500 rounded-2xl w-16 h-16 flex items-center justify-center text-emerald-400 shadow-[0_0_15px_rgba(16,185,129,0.2)]">
+            <i data-lucide="check-circle" class="w-8 h-8 animate-bounce"></i>
+          </span>
+          <h3 class="text-xl font-bold text-white mt-1">Complaint Filed Successfully!</h3>
+          <p class="text-xs text-slate-400 max-w-sm">
+            Your complaint has been registered in the IRPO India matrix. A volunteer officer in your district will be assigned to review it.
+          </p>
+        </div>
+
+        <!-- Receipt Details Sheet -->
+        <div id="receipt-sheet" class="bg-slate-900 border border-slate-800 rounded-2xl p-5 text-left text-xs font-mono flex flex-col gap-3">
+          <div class="text-center border-b border-slate-800 pb-2.5 mb-1.5 flex justify-between items-center">
+            <span class="font-bold text-amber-500 uppercase tracking-widest text-[9px]">OFFICIAL COMPLAINT RECEIPT</span>
+            <span class="text-[9px] text-slate-500" id="receipt-date">28-05-2026</span>
+          </div>
+          
+          <div class="grid grid-cols-2 gap-2">
+            <span class="text-slate-500">Complainant:</span>
+            <span class="text-white font-bold text-right" id="rec-name">John Doe</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <span class="text-slate-500">Contact Phone:</span>
+            <span class="text-white text-right" id="rec-phone">+91-99999 99999</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <span class="text-slate-500">Location:</span>
+            <span class="text-white text-right" id="rec-district">Krishnagiri, TN</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <span class="text-slate-500">Category:</span>
+            <span class="text-amber-400 text-right" id="rec-category">Consumer Dispute</span>
+          </div>
+          <div class="border-t border-slate-800 pt-2 flex flex-col gap-1">
+            <span class="text-slate-500">Complaint summary:</span>
+            <p class="text-slate-300 italic text-[11px] leading-relaxed" id="rec-desc">...</p>
+          </div>
+          
+          <div class="border-t border-slate-800 pt-2.5 mt-1.5 flex justify-between items-center text-[10px]">
+            <span class="text-slate-500">Reference ID:</span>
+            <span class="font-extrabold text-emerald-400 font-mono tracking-wider" id="rec-ref">IRPO/COMP/938481</span>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex gap-3 justify-center">
+          <button onclick="printReceipt()" class="btn-action bg-slate-900 border border-slate-800 text-slate-300 px-4 py-2 rounded-xl text-xs font-semibold hover:bg-slate-800 transition active:scale-95 flex items-center gap-1.5">
+            <i data-lucide="printer" class="w-4 h-4"></i> Print Receipt
+          </button>
+          <button onclick="resetComplaintForm()" class="btn-action bg-amber-500 text-slate-950 px-4 py-2 rounded-xl text-xs font-bold hover:bg-amber-400 transition active:scale-95 flex items-center gap-1.5">
+            <i data-lucide="plus" class="w-4 h-4"></i> File Another
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: HUMAN RIGHTS EDUCATION -->
+    <section id="content-education" class="tab-content hidden flex flex-col gap-6 text-left">
+      <div class="border-b border-slate-800 pb-3">
+        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+          <i data-lucide="book-open" class="text-amber-400 w-5 h-5"></i> Citizen Rights Codex
+        </h2>
+        <p class="text-xs text-slate-400 mt-1">"Rights are our Life! Don't lose your Rights! Don't take away the Rights of others!"</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Right 1 -->
+        <div class="glass-panel border-slate-800 bg-slate-900/10 p-5 flex flex-col gap-2.5">
+          <span class="text-xs font-bold text-amber-500 font-mono uppercase tracking-wider">Article 21 (India)</span>
+          <h4 class="text-base font-bold text-white">Right to Life and Personal Liberty 🛡️</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            No person shall be deprived of their life or personal liberty except according to procedure established by law. This guarantees your basic freedom, dignity, and personal safety.
+          </p>
+        </div>
+        
+        <!-- Right 2 -->
+        <div class="glass-panel border-slate-800 bg-slate-900/10 p-5 flex flex-col gap-2.5">
+          <span class="text-xs font-bold text-amber-500 font-mono uppercase tracking-wider">Consumer Act 2019</span>
+          <h4 class="text-base font-bold text-white">Right to Safety and Choice 🛍️</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Guarantees protection against marketing of goods hazardous to life and property, the right to be informed about quality/purity, and the right to seek redressal against unfair trade practices.
+          </p>
+        </div>
+
+        <!-- Right 3 -->
+        <div class="glass-panel border-slate-800 bg-slate-900/10 p-5 flex flex-col gap-2.5">
+          <span class="text-xs font-bold text-amber-500 font-mono uppercase tracking-wider">Civic Guarantee</span>
+          <h4 class="text-base font-bold text-white">Right to Clean Environment & Water 💧</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Every citizen has a right to live in an environment free of pollution and hazardous substances. Local Municipalities/Panchayats are legally bound to preserve local hygiene, drainage, and streetlights.
+          </p>
+        </div>
+
+        <!-- Right 4 -->
+        <div class="glass-panel border-slate-800 bg-slate-900/10 p-5 flex flex-col gap-2.5">
+          <span class="text-xs font-bold text-amber-500 font-mono uppercase tracking-wider">Bureaucracy Code</span>
+          <h4 class="text-base font-bold text-white">Protection against Illegal Custody/Abuse 👮</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            The Constitution guarantees that any arrested person must be informed of the reasons for arrest and produced before the nearest magistrate within 24 hours of arrest.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ABOUT TRUST & REGISTRATIONS -->
+    <section id="content-about" class="tab-content hidden flex flex-col gap-6 text-left">
+      <div class="glass-panel border-slate-800 bg-slate-900/20 p-6 md:p-8 flex flex-col gap-5">
+        <h3 class="text-lg font-bold text-white border-b border-slate-800 pb-3 flex items-center gap-2">
+          <i data-lucide="shield" class="text-amber-500 w-5 h-5"></i> About the Organization
+        </h3>
+        <p class="text-xs md:text-sm text-slate-300 leading-relaxed">
+          The **International Rights Protection Organization (IRPO)** is a registered, non-profit human rights advocacy and civic coordination trust. Our mission is to promote legal literacy, assist underprivileged citizens in protecting their human rights, and provide civic facilitation.
+        </p>
+
+        <!-- Registrations Section -->
+        <div class="flex flex-col gap-3.5 mt-3">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest">Government Registry Records</h4>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
+            <div class="flex justify-between border-b border-slate-800/80 pb-2">
+              <span class="text-slate-500">Trust Regd No:</span>
+              <span class="text-slate-300 font-bold">381/25-26</span>
+            </div>
+            <div class="flex justify-between border-b border-slate-800/80 pb-2">
+              <span class="text-slate-500">MSME Udyam ID:</span>
+              <span class="text-slate-300 font-bold">KR-03-0441211</span>
+            </div>
+            <div class="flex justify-between border-b border-slate-800/80 pb-2 md:border-none">
+              <span class="text-slate-500">Niti Aayog Unique ID:</span>
+              <span class="text-slate-300 font-bold">KA/2025/0786539</span>
+            </div>
+            <div class="flex justify-between border-b border-slate-800/80 pb-2 md:border-none">
+              <span class="text-slate-500">Unique Regd. Code:</span>
+              <span class="text-slate-300 font-bold">AACTI4935NE2025101</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full border-t border-slate-800/80 my-2"></div>
+
+        <!-- Leadership block -->
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+          <div class="text-xs">
+            <span class="text-slate-500 font-bold uppercase text-[9px] block mb-1">Founder & Chief Authority</span>
+            <strong class="text-white text-sm block">Dr. K MAREGOWDA</strong>
+            <span class="text-slate-400">IRPO India HQ, Bengaluru</span>
+          </div>
+
+          <div class="bg-amber-950/20 border border-amber-900/40 rounded-xl p-4 max-w-sm text-xs text-amber-500 leading-relaxed font-medium">
+            <strong>Mandatory Code:</strong> All nominated district officers must take an Oath of Integrity, establish a local human rights project within 30 days, and maintain transparent, ethical public service.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer contact and info -->
+    <footer class="mt-8 pt-6 border-t border-slate-800/80 text-xs text-slate-500 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-bold text-slate-400 uppercase tracking-wider text-[10px] mb-1">International Rights Protection Organization</p>
+        <p>BDA Complex, Sector-6, HSR Layout, Bengaluru - 560 102. Karnataka, India.</p>
+        <p class="mt-1">Email: <a href="mailto:info@irpohumanrights.org" class="text-amber-500 hover:underline">info@irpohumanrights.org</a> | Call Support: +91-99525 29555</p>
+      </div>
+
+      <div class="text-center md:text-right">
+        <p class="text-amber-500/80 font-bold tracking-wide italic font-mono text-[10px]">
+          "Rights are our Life! Don't lose your Rights!! Don't take away the Rights of Others!!!"
+        </p>
+        <p class="text-[9px] text-slate-600 mt-1">Official IRPO India Portal Redesign Mockup.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

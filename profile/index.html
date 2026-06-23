@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shri K Sathyanarayan Moorthy - District President | IRPO Krishnagiri</title>
+  <!-- Google Fonts: Outfit for body, Space Grotesk for titles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Tailwind CSS CDN for layouts and style structure -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-space min-h-screen text-slate-100 flex flex-col justify-between selection:bg-amber-500 selection:text-slate-900">
+
+  <!-- Background Decorative Glows -->
+  <div class="stars-container pointer-events-none">
+    <div class="glow bg-sky-900/20 top-[-20%] left-[-10%] w-[50%] h-[50%]"></div>
+    <div class="glow bg-amber-900/10 bottom-[-10%] right-[-10%] w-[50%] h-[50%]"></div>
+  </div>
+
+  <div class="container mx-auto px-4 py-8 max-w-5xl flex-grow">
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-slate-800/80 pb-6 mb-8">
+      <div class="flex items-center gap-4 text-center md:text-left">
+        <div class="w-12 h-12 bg-white border border-slate-200/80 rounded-xl overflow-hidden shadow-md flex items-center justify-center p-0.5">
+          <img src="logo.jpg" alt="IRPO Logo" class="max-w-full max-h-full object-contain">
+        </div>
+        <div>
+          <h1 class="text-xl md:text-2xl font-bold tracking-tight text-white flex flex-wrap items-center gap-2 justify-center md:justify-start">
+            INTERNATIONAL RIGHTS
+            <span class="text-xs font-semibold px-2 py-0.5 bg-amber-950/60 border border-amber-500/50 rounded-full text-amber-400 font-mono tracking-wider uppercase">
+              IRPO INDIA
+            </span>
+          </h1>
+          <p class="text-xs text-slate-400 font-medium mt-0.5">Regd. Under I.T.A., MSME, & NITI AAYOG (Govt. of India)</p>
+        </div>
+      </div>
+      <div class="flex gap-3">
+        <button onclick="window.print()" class="btn-action flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 text-slate-300 py-2 px-4 rounded-xl text-xs font-semibold transition active:scale-95 shadow-md">
+          <i data-lucide="printer" class="w-4 h-4"></i> Print Profile
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Grid Layout -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- Left Column: Personal Card and Info (4 cols) -->
+      <section class="lg:col-span-5 flex flex-col gap-6 w-full">
+        
+        <!-- Profile Intro Panel -->
+        <div class="glass-panel border-amber-500/20 bg-slate-900/40 p-6 flex flex-col items-center text-center relative overflow-hidden group">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-amber-500/5 rounded-bl-full pointer-events-none"></div>
+          
+          <!-- Avatar Icon Placeholder -->
+          <div class="w-24 h-24 rounded-full border-2 border-amber-500 bg-slate-950 flex items-center justify-center text-4xl shadow-xl shadow-amber-950/20 relative group-hover:scale-105 transition-transform duration-300">
+            <span class="font-bold text-amber-400 font-title">KSM</span>
+          </div>
+
+          <h2 class="text-xl font-bold text-white mt-4">K SATHYANARAYANA MOORTHY</h2>
+          <span class="text-xs font-bold text-amber-400 tracking-widest uppercase bg-amber-950/40 border border-amber-900/60 px-3 py-1 rounded-full mt-2">
+            District President
+          </span>
+          <p class="text-xs text-slate-400 mt-2">Krishnagiri District, Tamil Nadu</p>
+          
+          <div class="w-full border-t border-slate-800/80 my-4"></div>
+
+          <!-- Quick statistics / key details -->
+          <div class="grid grid-cols-2 gap-4 w-full text-left text-xs">
+            <div class="bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/50">
+              <span class="text-slate-500 font-semibold block uppercase text-[9px] tracking-wider">ID Number</span>
+              <span class="text-slate-300 font-mono font-bold">IRPO/TN/6003</span>
+            </div>
+            <div class="bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/50">
+              <span class="text-slate-500 font-semibold block uppercase text-[9px] tracking-wider">Blood Group</span>
+              <span class="text-amber-400 font-bold">O +ve</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Flippable ID Card Container -->
+        <div class="flex flex-col gap-3">
+          <div class="flex justify-between items-center px-1">
+            <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider">Interactive ID Card</h3>
+            <span class="text-[10px] text-amber-400/80 italic flex items-center gap-1">
+              <i data-lucide="info" class="w-3 h-3"></i> Click card to flip
+            </span>
+          </div>
+
+          <div class="card-container" onclick="flipCard()">
+            <div class="card-3d" id="id-card">
+              
+              <!-- FRONT OF CARD -->
+              <div class="card-face card-front bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border-2 border-amber-500/80 p-5 flex flex-col justify-between shadow-2xl">
+                <!-- Header of Card -->
+                <div class="flex justify-between items-start">
+                  <div class="flex items-center gap-2">
+                    <div class="w-7 h-7 bg-white rounded overflow-hidden flex items-center justify-center p-0.5">
+                      <img src="logo.jpg" alt="IRPO Logo" class="max-w-full max-h-full object-contain">
+                    </div>
+                    <div class="text-left">
+                      <h4 class="text-[9px] font-extrabold text-white leading-tight uppercase font-title tracking-wider">INTERNATIONAL RIGHTS</h4>
+                      <p class="text-[7px] text-slate-400 leading-tight uppercase font-medium">PROTECTION ORGANIZATION</p>
+                    </div>
+                  </div>
+                  <span class="text-[6px] text-slate-400 font-semibold text-right leading-tight">
+                    REGD: 381/25-26<br>UDYAM: KR-03-0441211
+                  </span>
+                </div>
+
+                <!-- Body of Card -->
+                <div class="flex gap-4 items-center my-3 text-left">
+                  <!-- Card Picture Frame -->
+                  <div class="w-16 h-20 rounded border border-slate-700 bg-slate-900 flex flex-col items-center justify-center relative overflow-hidden flex-shrink-0">
+                    <i data-lucide="user" class="text-slate-600 w-10 h-10"></i>
+                    <div class="absolute bottom-0 inset-x-0 bg-amber-500 text-[6px] text-slate-950 font-bold py-0.5 text-center uppercase tracking-wider">
+                      IRPO
+                    </div>
+                  </div>
+                  <!-- Name and Title -->
+                  <div class="flex flex-col gap-1">
+                    <span class="text-[12px] font-extrabold text-white uppercase tracking-tight leading-tight">
+                      K SATHYANARAYANA MOORTHY
+                    </span>
+                    <span class="text-[8px] font-extrabold text-amber-400 uppercase tracking-widest leading-none">
+                      DISTRICT PRESIDENT
+                    </span>
+                    <span class="text-[7px] text-slate-400 leading-tight">
+                      Krishnagiri District, TN
+                    </span>
+                    <span class="text-[8px] font-mono text-slate-300 font-bold bg-slate-900 border border-slate-800/80 px-1.5 py-0.5 rounded w-max mt-1">
+                      No. IRPO/TN/6003
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Footer of Card -->
+                <div class="flex justify-between items-center border-t border-slate-800/80 pt-2 text-[6px] text-slate-400">
+                  <span class="font-bold text-amber-500 uppercase tracking-wider">Rights are our Life!</span>
+                  <span>Auth. Sign: <strong class="text-white">Dr. K Maregowda</strong></span>
+                </div>
+              </div>
+              
+              <!-- BACK OF CARD -->
+              <div class="card-face card-back bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 border-2 border-amber-500/80 p-5 flex flex-col justify-between shadow-2xl text-left">
+                <!-- Top Details -->
+                <div class="flex flex-col gap-1 text-[8px]">
+                  <div class="flex border-b border-slate-800 pb-1 justify-between">
+                    <span class="text-slate-500 font-bold">D.O.B.</span>
+                    <span class="text-slate-300 font-bold">15-07-1962</span>
+                  </div>
+                  <div class="flex border-b border-slate-800 py-0.5 justify-between">
+                    <span class="text-slate-500 font-bold">Blood Group</span>
+                    <span class="text-amber-400 font-bold">O +ve</span>
+                  </div>
+                  <div class="flex border-b border-slate-800 py-0.5 justify-between">
+                    <span class="text-slate-500 font-bold">Contact</span>
+                    <span class="text-slate-300 font-bold">+91-86108 72764</span>
+                  </div>
+                  <div class="flex flex-col py-0.5">
+                    <span class="text-slate-500 font-bold">Address :</span>
+                    <span class="text-slate-300 leading-tight">
+                      M-209, TNHB, Phase VI, Near GKD Nagar,<br>Basthi Road, Hosur, Krishnagiri - 635109, TN
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Office Regd Detail -->
+                <div class="border-t border-slate-800/80 pt-1.5 flex flex-col gap-1 text-[6px]">
+                  <span class="text-slate-500 font-bold uppercase tracking-wider leading-none">Registered Office:</span>
+                  <span class="text-slate-400 leading-tight">
+                    BDA Complex, Sector-6, HSR Layout, Bengaluru - 560102.
+                  </span>
+                  <span class="text-slate-500">
+                    Email: info@irpohumanrights.org | Cell: 99525 29555
+                  </span>
+                </div>
+
+                <!-- Footer warning -->
+                <div class="bg-amber-950/20 border border-amber-900/40 text-amber-500/80 p-1.5 rounded text-[5px] leading-tight text-center">
+                  "THE RESPONSIBILITY OF SAFE PRESERVATION OF THIS ID CARD IS ON THE CARD HOLDER AND IS NOT TRANSFERABLE"
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Right Column: Formal Documentation (7 cols) -->
+      <section class="lg:col-span-7 flex flex-col gap-6 w-full text-left">
+        
+        <!-- Official Nomination Letter View -->
+        <div class="glass-panel border-slate-800 bg-slate-900/20 p-6 md:p-8 flex flex-col gap-6 relative shadow-lg">
+          
+          <!-- Document Header Certificate Style -->
+          <div class="text-center flex flex-col gap-3 border-b-2 border-double border-slate-800 pb-5">
+            <span class="text-[10px] text-amber-400 font-mono font-extrabold uppercase tracking-widest">
+              OFFICIAL APPOINTMENT RECORD
+            </span>
+            <h3 class="text-2xl font-bold tracking-tight text-white font-title">
+              NOMINATION LETTER
+            </h3>
+            <div class="flex flex-wrap justify-between items-center gap-2 text-[10px] text-slate-400 font-mono mt-1 px-2">
+              <span>Date: 28-05-2026</span>
+              <span>Ref: IRPO / TN / 6003</span>
+            </div>
+          </div>
+
+          <!-- Document Body -->
+          <div class="flex flex-col gap-4 text-sm text-slate-300 leading-relaxed font-body">
+            <p class="font-semibold text-slate-400 text-xs uppercase tracking-wider">Respected,</p>
+            
+            <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-4 flex flex-col gap-1 text-xs">
+              <span class="text-slate-500 uppercase font-bold text-[9px] tracking-wider">Nominated Officer</span>
+              <strong class="text-white text-base">Shri K SATHYANARAYANA MOORTHY</strong>
+              <span class="text-amber-400 font-semibold mt-1">DISTRICT PRESIDENT - Krishnagiri</span>
+              <span class="text-slate-400">Krishnagiri District, Tamil Nadu</span>
+            </div>
+
+            <p class="text-xs md:text-sm text-slate-300">
+              You have been nominated as the <strong class="text-white">DISTRICT PRESIDENT - Krishnagiri District (TN)</strong> of the International Rights Protection Organization. We hope that by staying in the dignity of your position, you will take the objectives of the organization to the people.
+            </p>
+            
+            <p class="text-xs md:text-sm text-slate-300">
+              You will make people aware about the eradication of Human Rights violations through the projects of the organization. You will follow the rules of law. You will do all your work honestly and transparently. You will work for public interest. You will always show honesty in your life.
+            </p>
+            
+            <!-- Mandatory Directives (Important Warning Boxes) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+              <div class="bg-amber-950/20 border border-amber-900/40 rounded-xl p-4 text-xs">
+                <div class="flex items-center gap-1.5 text-amber-400 font-bold mb-1.5">
+                  <i data-lucide="calendar" class="w-4 h-4"></i>
+                  <span class="uppercase text-[10px] tracking-wider">PROJECT DEADLINE</span>
+                </div>
+                <p class="text-slate-400 leading-normal">
+                  It is mandatory to complete a project on the **eradication of Human Rights violations** as per the guidelines of the organization within **one month** of taking membership.
+                </p>
+              </div>
+              <div class="bg-sky-950/20 border border-sky-900/40 rounded-xl p-4 text-xs">
+                <div class="flex items-center gap-1.5 text-sky-400 font-bold mb-1.5">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  <span class="uppercase text-[10px] tracking-wider">INTEGRITY OATH</span>
+                </div>
+                <p class="text-slate-400 leading-normal">
+                  It is mandatory to administer the official **Oath of Integrity** to at least **6 people** within **one month** of starting your presidency.
+                </p>
+              </div>
+            </div>
+
+            <p class="text-xs md:text-sm text-slate-300">
+              You will report any incidents of Human Rights to the government agency. You will recruit good, dedicated people to membership in the foundation.
+            </p>
+
+            <p class="text-slate-400 italic text-xs mt-2">
+              "The nominated Letter is hereby handed over to you with warm and Best Wishes."
+            </p>
+          </div>
+
+          <!-- Document Footer -->
+          <div class="border-t border-slate-800/80 pt-6 mt-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left text-xs">
+              <span class="text-slate-500 font-bold uppercase text-[9px] tracking-wider block mb-1">Issue Authority</span>
+              <strong class="text-white block">Dr. K MAREGOWDA</strong>
+              <span class="text-slate-400 font-medium">Founder & Chief, IRPO India</span>
+            </div>
+            
+            <div class="bg-red-950/10 border border-red-900/30 p-3 rounded-xl max-w-xs text-[10px] leading-normal text-red-400 font-medium text-center md:text-left">
+              <strong>Code of Integrity Note:</strong> If you are involved in any illegal activities, your IRPO Membership will be immediately cancelled.
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Registry & Recognition Details (Govt of India Details) -->
+        <div class="glass-panel border-slate-800/60 bg-slate-900/10 p-6 flex flex-col gap-4">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest">REGISTRATION CREDENTIALS</h4>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
+            <div class="flex justify-between border-b border-slate-800 pb-1.5">
+              <span class="text-slate-500">Registry No:</span>
+              <span class="text-slate-300 font-bold">381/25-26</span>
+            </div>
+            <div class="flex justify-between border-b border-slate-800 pb-1.5">
+              <span class="text-slate-500">MSME Udyam:</span>
+              <span class="text-slate-300 font-bold">KR-03-0441211</span>
+            </div>
+            <div class="flex justify-between border-b border-slate-800 pb-1.5 md:border-none">
+              <span class="text-slate-500">Niti Aayog ID:</span>
+              <span class="text-slate-300 font-bold">KA/2025/0786539</span>
+            </div>
+            <div class="flex justify-between border-b border-slate-800 pb-1.5 md:border-none">
+              <span class="text-slate-500">Unique Regd:</span>
+              <span class="text-slate-300 font-bold">AACTI4935NE2025101</span>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Footer contact and info -->
+    <footer class="mt-12 pt-8 border-t border-slate-800/80 text-xs text-slate-500 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-bold text-slate-400 uppercase tracking-wider text-[10px] mb-1">International Rights Protection Organization</p>
+        <p>BDA Complex, Sector-6, HSR Layout, Bengaluru - 560 102. Karnataka, India.</p>
+        <p class="mt-1">Email: <a href="mailto:info@irpohumanrights.org" class="text-amber-500 hover:underline">info@irpohumanrights.org</a> | Call: +91-99525 29555</p>
+      </div>
+
+      <div class="text-center md:text-right">
+        <p class="text-amber-500/80 font-bold tracking-wide italic font-mono text-[10px]">
+          "Rights are our Life! Don't lose your Rights!! Don't take away the Rights of Others!!!"
+        </p>
+        <p class="text-[9px] text-slate-600 mt-1">Official Member Portfolio Card & Nominated presidential details page.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
